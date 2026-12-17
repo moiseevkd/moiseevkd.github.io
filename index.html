@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Комплект практических работ №5–13 по технологиям создания web-приложений.">
+  <meta name="theme-color" content="#172820">
+  <title>Практические работы 5–13 — Моисеев Кирилл</title>
+  <style>
+    :root{--ink:#1d2924;--muted:#738078;--paper:#f3f5f0;--line:#dfe6df;--green:#1d624b;--white:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+    .hero{padding:76px 0 50px;display:flex;justify-content:space-between;align-items:end;gap:30px}
+    .eyebrow{font-size:9px;letter-spacing:.18em;font-weight:900;color:var(--green)}
+    h1{font-size:clamp(42px,7vw,78px);line-height:.94;letter-spacing:-.07em;margin:18px 0}
+    .hero p{max-width:560px;color:var(--muted);line-height:1.7;font-size:13px}
+    .meta{font-size:10px;color:var(--muted);text-align:right;white-space:nowrap}
+    .group{margin:26px 0 46px}
+    .group-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:14px}
+    .group h2{font-size:20px;letter-spacing:-.04em;margin:0}
+    .group-head span{font-size:9px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .card{display:flex;flex-direction:column;min-height:178px;background:white;border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #1d392b12}
+    .card-top{display:flex;justify-content:space-between;align-items:center}
+    .number{font-size:11px;color:var(--green);font-weight:900}
+    .tag{font-size:8px;color:var(--green);background:#e7f0e8;border-radius:99px;padding:6px 8px}
+    .card h3{font-size:16px;margin:20px 0 7px;letter-spacing:-.03em}
+    .card p{font-size:10px;color:var(--muted);line-height:1.6;margin:0}
+    .open{margin-top:auto;padding-top:18px;font-size:10px;color:var(--green);font-weight:900}
+    .footer{background:#172820;color:#d9e4dc;padding:24px 0;font-size:9px}
+    .footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{display:block;padding:50px 0 34px}.meta{text-align:left;margin-top:18px}.grid{grid-template-columns:1fr}.card{min-height:150px}.group-head{align-items:start;gap:10px;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div><span class="eyebrow">ПГТУ · WEB DEVELOPMENT PRACTICUM</span><h1>Практика.<br><span style="color:#1d624b">От HTML до PWA.</span></h1><p>Единый комплект практических работ №5–13. Каждая работа содержит исходный код, локальные ресурсы, отчёт и материалы для подготовки к защите.</p></div>
+      <div class="meta">Моисеев Кирилл Дмитриевич<br>ИСТ-37 · Вариант 15 · 2026</div>
+    </section>
+    <section class="group"><div class="group-head"><h2>HTML, CSS и Bootstrap</h2><span>Практические работы 05–08</span></div><div class="grid">
+      <a class="card" href="lab5/"><div class="card-top"><span class="number">05</span><span class="tag">HTML5 · 15</span></div><h3>Структурные элементы HTML5</h3><p>Информационная панель проекта ОСБИЗ с семантическими блоками и показателями.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab6/"><div class="card-top"><span class="number">06</span><span class="tag">CSS3 · 15</span></div><h3>Введение в CSS3</h3><p>Сайт благотворительного фонда «Добро рядом»: карточки, визуальные состояния и CSS3.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab7/"><div class="card-top"><span class="number">07</span><span class="tag">GRID · FLEX · 15</span></div><h3>Методы компоновки</h3><p>Туристический сайт ATLAS с услугами, проектами, технологиями и адаптивной компоновкой.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab8/"><div class="card-top"><span class="number">08</span><span class="tag">BOOTSTRAP · 15</span></div><h3>Веб-интерфейс на Bootstrap</h3><p>Новостной портал «ГИК 12» о популярной культуре Марий Эл.</p><span class="open">Открыть работу ↗</span></a>
+    </div></section>
+    <section class="group"><div class="group-head"><h2>Frontend-разработка</h2><span>Практические работы 09–10</span></div><div class="grid">
+      <a class="card" href="lab9/"><div class="card-top"><span class="number">09</span><span class="tag">DOM · 15</span></div><h3>JavaScript для DOM</h3><p>Мини-магазин «ПОЛКА»: поиск, фильтры, карточки и интерактивная корзина.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab10/"><div class="card-top"><span class="number">10</span><span class="tag">REACT · 15</span></div><h3>React-компоненты</h3><p>Электронная библиотека BookTracker с компонентами, состоянием, поиском и календарём чтения.</p><span class="open">Открыть работу ↗</span></a>
+    </div></section>
+    <section class="group"><div class="group-head"><h2>Backend и Progressive Web App</h2><span>Практические работы 11–13</span></div><div class="grid">
+      <a class="card" href="lab11/"><div class="card-top"><span class="number">11</span><span class="tag">NODE.JS · POSTGRESQL · 15</span></div><h3>Backend на Node.js</h3><p>REST API магазина: каталог, корзина, заказы, валидация и PostgreSQL.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab12/"><div class="card-top"><span class="number">12</span><span class="tag">FLASK · POSTGRESQL · 15</span></div><h3>Backend на Python Flask</h3><p>REST API магазина на Flask и PostgreSQL с валидацией и транзакциями.</p><span class="open">Открыть работу ↗</span></a>
+      <a class="card" href="lab13/"><div class="card-top"><span class="number">13</span><span class="tag">PWA · 15</span></div><h3>Прогрессивное веб-приложение</h3><p>Мобильный магазин с manifest, Service Worker, Cache API, избранным и офлайн-режимом.</p><span class="open">Открыть работу ↗</span></a>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>Практические работы 05–13</span><span>ПГТУ · ИСТ-37 · Моисеев Кирилл Дмитриевич</span><span>2026</span></div></footer>
+</body></html>
