@@ -1,0 +1,2 @@
+GitHub Pages URL: https://moiseevkd.github.io/lab5/
+Upload the entire lab5 folder to the root of repository moiseevkd.github.io.

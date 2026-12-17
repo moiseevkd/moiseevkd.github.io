@@ -1,0 +1,2 @@
+GitHub Pages URL: https://moiseevkd.github.io/lab8/
+Upload the entire lab8 folder to the root of repository moiseevkd.github.io.
