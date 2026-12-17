@@ -1,2 +1,0 @@
-GitHub Pages URL: https://moiseevkd.github.io/lab6/
-Upload the entire lab6 folder to the root of repository moiseevkd.github.io.
