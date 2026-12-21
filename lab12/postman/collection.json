@@ -1,0 +1,84 @@
+{
+  "info": {
+    "name": "POLKA Store API — LAB12 / Variant 15",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    },
+    {
+      "key": "userId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Catalog",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products"
+      }
+    },
+    {
+      "name": "Search products",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products?search=лампа"
+      }
+    },
+    {
+      "name": "Product details",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products/1"
+      }
+    },
+    {
+      "name": "Add cart item",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"productId\":1,\"quantity\":2}"
+        },
+        "url": "{{baseUrl}}/api/cart/{{userId}}/items"
+      }
+    },
+    {
+      "name": "Get cart",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cart/{{userId}}"
+      }
+    },
+    {
+      "name": "Create order",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/orders/{{userId}}"
+      }
+    },
+    {
+      "name": "Order history",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/orders/{{userId}}"
+      }
+    }
+  ]
+}

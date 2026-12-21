@@ -1,0 +1,6 @@
+Статическая работа №13 предназначена для GitHub Pages.
+
+После публикации всего комплекта в корне репозитория страница будет доступна по адресу:
+https://username.github.io/repository-name/lab13/
+
+Замените `username` и `repository-name` на фактические значения своего GitHub-аккаунта и репозитория. Если репозиторий называется `username.github.io`, адрес будет `https://username.github.io/lab13/`.

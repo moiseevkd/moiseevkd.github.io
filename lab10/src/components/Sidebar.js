@@ -1,0 +1,5 @@
+window.Sidebar = function Sidebar({active,onSelect}) {
+  const h=React.createElement;
+  const items=[['▦','Моя библиотека','library'],['◷','План чтения','plan'],['♡','Избранное','favorites'],['▤','Прочитано','read'],['⌁','Статистика','stats']];
+  return h('aside',{className:'sidebar'},h('div',{className:'book-brand'},h('span',{className:'book-brand-mark'},'B'),h('span',null,h('b',null,'BookTracker'),h('small',null,'PERSONAL LIBRARY'))),h('div',{className:'side-label'},'РАБОЧЕЕ ПРОСТРАНСТВО'),h('nav',{className:'side-nav'},items.map(([icon,label,key])=>h('button',{key,className:active===key?'active':'',onClick:()=>onSelect(key)},h('span',null,icon),label))),h('div',{className:'side-user'},h('span',{className:'avatar'},'КМ'),h('div',null,h('b',null,'Кирилл Моисеев'),h('small',null,'Личная библиотека'))));
+};

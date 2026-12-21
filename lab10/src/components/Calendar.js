@@ -1,0 +1,6 @@
+window.Calendar = function Calendar({selectedDate,onSelect,events}) {
+  const h=React.createElement;
+  const days=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];
+  const values=[...Array(35)].map((_,i)=>i<1?null:i>31?null:i);
+  return h('section',{className:'right-card'},h('h3',null,'Календарь чтения'),h('div',{className:'calendar-head'},h('span',null,'Декабрь 2026'),h('span',null,'‹   ›')),h('div',{className:'calendar-grid'},days.map(d=>h('span',{key:d,className:'weekday'},d)),values.map((day,i)=>day===null?h('span',{key:'e'+i},''):h('button',{key:day,className:`${selectedDate===day?'selected':''} ${events[day]?'has-event':''}`,onClick:()=>onSelect(day)},day))),h('div',{className:'progress-row'},h('span',null,'Цель чтения'),h('b',null,'12 / 20 дней')),h('div',{className:'progress-track'},h('span')),h('div',{className:'reading-list'},h('div',{className:'reading-event'},h('i',{className:'event-dot'}),h('div',null,'18:30 · Чтение «Дюны»',h('small',null,'Запланировано · 25 минут'))),h('div',{className:'reading-event'},h('i',{className:'event-dot planned'}),h('div',null,'20:00 · Заметки по главе',h('small',null,'В процессе · 15 минут')))));
+};

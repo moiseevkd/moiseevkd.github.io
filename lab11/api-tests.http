@@ -1,0 +1,35 @@
+@base = http://localhost:3000
+@userId = 1
+
+### Health
+GET {{base}}/api/health
+
+### Catalog
+GET {{base}}/api/products
+
+### Search / category filter
+GET {{base}}/api/products?search=лампа&category=Освещение
+
+### Product details
+GET {{base}}/api/products/1
+
+### Add to cart
+POST {{base}}/api/cart/{{userId}}/items
+Content-Type: application/json
+
+{"productId":1,"quantity":2}
+
+### Read cart
+GET {{base}}/api/cart/{{userId}}
+
+### Change quantity
+PATCH {{base}}/api/cart/{{userId}}/items/1
+Content-Type: application/json
+
+{"quantity":1}
+
+### Create order
+POST {{base}}/api/orders/{{userId}}
+
+### Order history
+GET {{base}}/api/orders/{{userId}}

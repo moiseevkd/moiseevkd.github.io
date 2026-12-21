@@ -1,0 +1,4 @@
+window.SearchBar = function SearchBar({query,onQueryChange,genre,onGenreChange}) {
+  const h=React.createElement;
+  return h('div',{className:'top-actions'},h('label',{className:'search-box'},h('span',null,'⌕'),h('input',{value:query,onChange:e=>onQueryChange(e.target.value),placeholder:'Поиск по названию или автору'})),h('select',{className:'top-icon',value:genre,onChange:e=>onGenreChange(e.target.value),'aria-label':'Фильтр по жанру'},['Все жанры','Фантастика','Детективы','Классика','Саморазвитие','Бизнес','Романы'].map(x=>h('option',{key:x,value:x},x))),h('button',{className:'top-icon',type:'button','aria-label':'Уведомления'},'♧'));
+};
